@@ -44,24 +44,24 @@ body {
 }
 
 .container .categorias-cartas select, .container .preco-cartas input {
-    padding: 16x 13x;
-    border-radius: 2x;
+    padding: 0 13px;
+    border-radius: 2px;
     border: 2px solid #6528D3;
     background-color: #F2EEFA;
     color: #130234;
     height: 52px;
 }
 
-.container  select:focus, 
-.container  input:focus,
-.container  select:focus-visible,
-.container  input:focus-visible {
-    outline: none;
+.container select:focus-visible,
+.container input:focus-visible {
+    outline: 2px solid #6528D3;
+    outline-offset: 3px;
 }
 
 .container select.categoria {
     appearance: none;
-    background: url(../imagens/seta-para-baixo.png) 97% center no-repeat;
+    padding-right: 36px;
+    background: url(../imagens/seta-para-baixo.png) right 12px center no-repeat;
 }
 
 .container .filtros .btn-filtrar {
