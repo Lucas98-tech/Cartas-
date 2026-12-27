@@ -161,3 +161,5 @@ body {
 .mostrar {
     display: block;
 }
+
+.cartas .carta[hidden] { display: none; }
