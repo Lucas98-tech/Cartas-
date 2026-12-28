@@ -14,7 +14,7 @@
         gap: 16px;
     }
 
-    .container .filtros .categoria-cartas, .container .filtros .preco-cartas, .container .filtros .btn-filtrar {
+    .container .filtros .categorias-cartas, .container .filtros .preco-cartas, .container .filtros .btn-filtrar {
         width: 65%;
     }
 
@@ -28,7 +28,7 @@
 }
 
 @media(max-width: 480px) {
-    .container .filtros .categoria-cartas, .container .filtros .preco-cartas, .container .filtros .btn-filtrar {
+    .container .filtros .categorias-cartas, .container .filtros .preco-cartas, .container .filtros .btn-filtrar {
         width: 100%;
     }
 }
